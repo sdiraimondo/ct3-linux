@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Crazy Taxi 3: High Roller",
+  "wikidata": "Q2431192",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "project": "ct3-linux",
+  "status": "playable",
+  "targets": ["Linux"],
+  "approach": "Static x86-to-C recompilation with a Win32 runtime and D3D9 through dxvk-native",
+  "maintainers": [{ "name": "sdiraimondo", "link": "https://github.com/sdiraimondo" }],
+  "notes": "Boots, shows menus and can be driven in-game on Linux, with sound and gamepad. Known bugs remain: in-game slowdowns, buggy intro cinematics, silent movies."
+}
